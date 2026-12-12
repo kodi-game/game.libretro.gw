@@ -6,7 +6,7 @@ GW is a Game & Watch simulator.
 
 ### License
 
-zlib
+Zlib
 
 ### Icon
 
